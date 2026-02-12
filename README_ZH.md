@@ -120,6 +120,13 @@ pip install requests
 
 ### 使用
 
+#### 快速安装
+```bash
+npx skills add MarcusYuan/skill-Idea-stitch-prd
+```
+
+#### 开始工作流
+
 从阶段一开始捕捉你的想法：
 
 ```

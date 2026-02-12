@@ -120,6 +120,13 @@ More details:
 
 ### Usage
 
+#### Quick Install
+```bash
+npx skills add MarcusYuan/skill-Idea-stitch-prd
+```
+
+#### Start Workflow
+
 Start with Phase 1 to capture your idea:
 
 ```
