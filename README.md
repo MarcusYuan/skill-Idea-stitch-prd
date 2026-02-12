@@ -228,7 +228,13 @@ Join our community to connect with other users and get support:
 | Platform | Link |
 |----------|------|
 | **Discord** | [Join our Discord](https://discord.gg/etwtxPtAu) |
-| **WeChat** | Scan the QR code in the project root (wechat-qr.png) or contact author |
+| **WeChat** | ![WeChat QR](./image.png) |
+
+### Support Us
+
+If you find IdeaStitch useful, please consider:
+- **Star this repository** ⭐ - Help others discover this project
+- **Share it** with your network
 
 Feel free to reach out for:
 - Questions about the skill

@@ -216,7 +216,13 @@ git checkout -b feature/你的功能
 | 平台 | 链接 |
 |------|------|
 | **Discord** | [加入 Discord 群](https://discord.gg/etwtxPtAu) |
-| **微信** | 微信扫描项目根目录的 ![alt text](image.png) 二维码，或联系作者 |
+| **微信** | ![微信二维码](./image.png) |
+
+### 支持我们
+
+如果你觉得 IdeaStitch 有帮助，请考虑：
+- **给本项目点个星星** ⭐ - 帮助更多人发现这个项目
+- **分享** 给你的朋友
 
 欢迎通过以下方式联系：
 - 关于技能的问题
